@@ -1,102 +1,99 @@
 # NFC Reader App
 
-Um aplicativo Flutter para leitura de tags NFC com interface moderna e tema escuro.
+A Flutter application for reading NFC tags with a modern interface and dark theme.
 
-## Funcionalidades
+## Features
 
-✨ **Características principais:**
-- 📱 Leitura de tags NFC (NDEF)
-- 🎯 Botão de scan circular (200x200px) com cor roxa (#6200EE)
-- 🔍 Exibição do UID da tag
-- 📝 Leitura e exibição de registros NDEF
-- ⏳ Estado de carregamento durante o scan
-- ❌ Tratamento de erros robusto
-- 🌙 Material Design com tema escuro
-- 📦 Gerenciamento de estado com StatefulWidget
+✨ **Main Features:**
+- 📱 NFC tag reading (NDEF)
+- 🎯 Circular scan button (200x200px) with purple color (#6200EE)
+- 🔍 Tag UID display
+- 📝 Reading and displaying NDEF records
+- ⏳ Loading state during scan
+- ❌ Robust error handling
+- 🌙 Material Design with dark theme
+- 📦 State management with StatefulWidget
 
-## Requisitos
+## Requirements
 
 - Flutter SDK (>=3.0.0)
-- Dispositivo com suporte a NFC
-- Android 5.0+ ou iOS 13.0+
+- Device with NFC support
+- Android 5.0+ or iOS 13.0+
 
-## Instalação
+## Installation
 
-1. Clone o repositório ou copie os arquivos
-2. Execute o comando para instalar as dependências:
+1. Clone the repository or copy the files
+2. Run the command to install dependencies:
 
 ```bash
 flutter pub get
 ```
 
-3. Para Android, certifique-se de que as permissões NFC estão configuradas no `AndroidManifest.xml`
-4. Para iOS, configure o `Info.plist` com as permissões NFC e adicione a capability NFC ao seu projeto no Xcode
+3. For Android, make sure NFC permissions are configured in `AndroidManifest.xml`
+4. For iOS, configure `Info.plist` with NFC permissions and add the NFC capability to your project in Xcode
 
-## Executar o App
+## Running the App
 
 ```bash
 flutter run
 ```
 
-## Configuração Adicional
+## Additional Configuration
 
 ### Android
 
-As permissões NFC já estão configuradas no arquivo `android/app/src/main/AndroidManifest.xml`.
+NFC permissions are already configured in the `android/app/src/main/AndroidManifest.xml` file.
 
 ### iOS
 
-1. Abra o projeto no Xcode
-2. Selecione o target "Runner"
-3. Vá em "Signing & Capabilities"
-4. Clique em "+ Capability"
-5. Adicione "Near Field Communication Tag Reading"
+1. Open the project in Xcode
+2. Select the "Runner" target
+3. Go to "Signing & Capabilities"
+4. Click "+ Capability"
+5. Add "Near Field Communication Tag Reading"
 
-As configurações do `Info.plist` já estão prontas.
+The `Info.plist` settings are already configured.
 
-## Como Usar
+## How to Use
 
-1. Abra o aplicativo
-2. Toque no botão circular roxo com o ícone NFC
-3. Aproxime uma tag NFC do dispositivo
-4. Os dados da tag (UID e registros NDEF) serão exibidos em um card abaixo do botão
+1. Open the application
+2. Tap the circular purple button with the NFC icon
+3. Bring an NFC tag close to the device
+4. The tag data (UID and NDEF records) will be displayed in a card below the button
 
-## Tratamento de Erros
+## Error Handling
 
-O app lida com os seguintes cenários:
-- ✅ NFC não disponível no dispositivo
-- ✅ Nenhuma tag encontrada
-- ✅ Erro ao ler a tag
-- ✅ Tag sem registros NDEF
-- ✅ Erro na sessão NFC
+The app handles the following scenarios:
+- ✅ NFC not available on device
+- ✅ No tag found
+- ✅ Error reading tag
+- ✅ Tag without NDEF records
+- ✅ NFC session error
 
-## Estrutura do Projeto
+## Project Structure
 
 ```
 lib/
-  └── main.dart          # Código principal do app
+  └── main.dart          # Main app code
 android/
   └── app/src/main/
-      └── AndroidManifest.xml  # Configurações Android
+      └── AndroidManifest.xml  # Android configuration
 ios/
   └── Runner/
-      └── Info.plist     # Configurações iOS
-pubspec.yaml             # Dependências do projeto
+      └── Info.plist     # iOS configuration
+pubspec.yaml             # Project dependencies
 ```
 
-## Dependências
+## Dependencies
 
-- `nfc_manager: ^3.5.0` - Gerenciamento de NFC
+- `nfc_manager: ^4.1.1` - NFC management
 
-## Observações
+## Notes
 
-- Em dispositivos iOS, o NFC só funciona a partir do iPhone 7 ou superior
-- Algumas tags NFC podem não ter registros NDEF
-- O app exibe o UID da tag mesmo quando não há registros NDEF disponíveis
+- On iOS devices, NFC only works from iPhone 7 or later
+- Some NFC tags may not have NDEF records
+- The app displays the tag UID even when there are no NDEF records available
 
-## Licença
+## License
 
-Este projeto é fornecido como está, sem garantias.
-
-
-
+This project is provided as is, without warranties.
